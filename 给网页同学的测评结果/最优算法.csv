@@ -1,0 +1,3 @@
+﻿数据集,模型,NDCG@10
+Amazon Digital Music 5-core,BPR,0.059
+MovieLens-100K,BPR,0.1292

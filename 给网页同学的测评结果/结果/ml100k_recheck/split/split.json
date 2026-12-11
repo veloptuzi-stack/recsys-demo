@@ -1,0 +1,14 @@
+{
+  "name": "ml-100k",
+  "n_users": 943,
+  "n_items": 1682,
+  "n_train": 98177,
+  "n_val": 895,
+  "n_test": 928,
+  "config": {
+    "kind": "leave_last_relevant_out",
+    "threshold": 5.0,
+    "n_val": 1,
+    "n_test": 1
+  }
+}

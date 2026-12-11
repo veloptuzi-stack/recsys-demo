@@ -1,0 +1,80 @@
+{
+  "dataset": {
+    "dataset": "ml-100k",
+    "n_users": 943,
+    "n_items": 1682,
+    "n_ratings": 100000,
+    "sparsity": 0.936953,
+    "rating_min": 1.0,
+    "rating_max": 5.0,
+    "rating_mean": 3.5299,
+    "user_ratings_min": 20,
+    "user_ratings_median": 65.0,
+    "user_ratings_max": 737,
+    "item_ratings_min": 1,
+    "item_ratings_median": 27.0,
+    "item_ratings_max": 583
+  },
+  "split": {
+    "kind": "leave_last_relevant_out",
+    "threshold": 5.0,
+    "n_val": 1,
+    "n_test": 1
+  },
+  "split_fingerprint": "2952edbe7f98",
+  "models": {
+    "pop": {
+      "mode": "count",
+      "prior_count": 20.0
+    },
+    "pmf": {
+      "dim": 5,
+      "solver": "als",
+      "lr": 0.05,
+      "epochs": 40,
+      "reg": 0.05,
+      "als_reg": 5.0,
+      "als_iters": 20,
+      "init_std": 0.01,
+      "clip": 5.0
+    },
+    "bpr": {
+      "dim": 30,
+      "lr": 0.05,
+      "reg": 0.01,
+      "epochs": 30,
+      "neg_per_pos": 1,
+      "init_std": 0.05,
+      "positive_threshold": 4.0
+    },
+    "ccr": {
+      "dim": 20,
+      "lr": 0.005,
+      "reg": 0.02,
+      "epochs": 50,
+      "rho": 3,
+      "init_std": 0.05,
+      "use_context": true
+    }
+  },
+  "max_epochs": {
+    "bpr": 30,
+    "ccr": 55
+  },
+  "patience": {
+    "bpr": 5,
+    "ccr": 10
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ks": [
+    5,
+    10
+  ],
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "runtime_seconds": 209.7
+}

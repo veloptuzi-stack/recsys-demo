@@ -1,0 +1,9 @@
+﻿数据集,领域,结果目录,用户数,物品数,评分数,稀疏度,模型,model_key,NDCG@5,NDCG@5_std,NDCG@10,NDCG@10_std,HR@10,HR@10_std,Coverage@10,Coverage@10_std,训练秒数,n_seeds,划分指纹,split,threshold,n_train,n_val,n_test,运行总耗时秒
+Amazon Digital Music 5-core,电商音乐评论,结果/amazon_digital_music,5541,3568,64706,0.9967,Pop,pop,0.0096,0.0,0.0145,0.0,0.0317,0.0,0.0081,0.0,0.0,3,88cad7f31d14,leave_last_relevant_out,5.0,54469,4911,5326,631.0
+Amazon Digital Music 5-core,电商音乐评论,结果/amazon_digital_music,5541,3568,64706,0.9967,PMF,pmf,0.005,0.0004,0.0073,0.0004,0.0151,0.0002,0.0626,0.0009,5.8,3,88cad7f31d14,leave_last_relevant_out,5.0,54469,4911,5326,631.0
+Amazon Digital Music 5-core,电商音乐评论,结果/amazon_digital_music,5541,3568,64706,0.9967,BPR,bpr,0.0463,0.0011,0.059,0.0016,0.1088,0.0026,0.3639,0.0122,60.4,3,88cad7f31d14,leave_last_relevant_out,5.0,54469,4911,5326,631.0
+Amazon Digital Music 5-core,电商音乐评论,结果/amazon_digital_music,5541,3568,64706,0.9967,CCR,ccr,0.0303,0.001,0.0402,0.0012,0.0792,0.0017,0.1512,0.0019,139.9,3,88cad7f31d14,leave_last_relevant_out,5.0,54469,4911,5326,631.0
+MovieLens-100K,电影,结果/ml100k_relevant,943,1682,100000,0.937,Pop,pop,0.0458,0.0,0.0602,0.0,0.1164,0.0,0.0547,0.0,0.0,3,2952edbe7f98,leave_last_relevant_out,5.0,98177,895,928,113.4
+MovieLens-100K,电影,结果/ml100k_relevant,943,1682,100000,0.937,PMF,pmf,0.0373,0.0031,0.0478,0.0024,0.092,0.0018,0.1887,0.0032,1.1,3,2952edbe7f98,leave_last_relevant_out,5.0,98177,895,928,113.4
+MovieLens-100K,电影,结果/ml100k_relevant,943,1682,100000,0.937,BPR,bpr,0.105,0.0052,0.1292,0.0033,0.2328,0.0058,0.2358,0.0088,23.1,3,2952edbe7f98,leave_last_relevant_out,5.0,98177,895,928,113.4
+MovieLens-100K,电影,结果/ml100k_relevant,943,1682,100000,0.937,CCR,ccr,0.0972,0.0039,0.1186,0.0047,0.2101,0.0173,0.2233,0.0161,13.2,3,2952edbe7f98,leave_last_relevant_out,5.0,98177,895,928,113.4
